@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRE - SAT EXAM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <h1>PRE - SAT EXAM</h1>
+        <p id="welcomeSmall">Welcome — please login to start</p>
+      </header>
+
+      <!-- Login -->
+      <div id="loginPanel">
+        <h3>Login</h3>
+        <input id="nameInput" placeholder="Enter your name">
+        <div>
+          <button class="btn" id="startBtn">Start Exam</button>
+        </div>
+      </div>
+
+      <!-- Dashboard -->
+      <div id="dashboardPanel" class="hidden">
+        <h3 id="greetUser"></h3>
+        <p>Select a subject and difficulty level:</p>
+        <div id="subjectsContainer"></div>
+      </div>
+
+      <!-- Quiz -->
+      <div id="quizPanel" class="hidden">
+        <h3 id="quizTitle"></h3>
+        <p id="timer" style="font-weight:bold; color:#5563DE;"></p>
+        <form id="quizForm"></form>
+        <button class="btn" id="submitBtn">Submit Test</button>
+      </div>
+
+      <!-- Result -->
+      <div id="resultPanel" class="hidden">
+        <h3>Results Summary</h3>
+        <p id="scoreDisplay"></p>
+        <canvas id="chartCanvas" width="400" height="250"></canvas><br>
+        <button class="btn" id="backBtn">Back to Dashboard</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="pre_sat_exam.js"></script>
+</body>
+</html>
+
